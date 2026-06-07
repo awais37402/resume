@@ -1,0 +1,308 @@
+/* Modern Template Styles */
+.modern-template {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+.modern-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 40px;
+}
+
+.modern-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.modern-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: 0.9rem;
+}
+
+.modern-contact span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.modern-body {
+  padding: 40px;
+}
+
+.modern-section {
+  margin-bottom: 30px;
+}
+
+.modern-section h2 {
+  color: #667eea;
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 8px;
+}
+
+.modern-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.modern-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.modern-skill-tag {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+}
+
+.modern-experience p,
+.modern-education p,
+.modern-certifications p {
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+/* ATS Template Styles */
+.ats-template {
+  background: white;
+  font-family: 'Arial', sans-serif;
+  padding: 40px;
+  border-radius: 8px;
+}
+
+.ats-header {
+  margin-bottom: 30px;
+}
+
+.ats-header h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #000;
+}
+
+.ats-contact {
+  font-size: 0.85rem;
+  color: #444;
+  margin-bottom: 15px;
+}
+
+.ats-hr {
+  border: none;
+  border-top: 2px solid #000;
+  margin: 15px 0;
+}
+
+.ats-section {
+  margin-bottom: 25px;
+}
+
+.ats-section h2 {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  color: #000;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 5px;
+}
+
+.ats-section p {
+  margin-bottom: 5px;
+  line-height: 1.4;
+}
+
+.ats-skills {
+  line-height: 1.5;
+}
+
+/* Minimal Template Styles */
+.minimal-template {
+  background: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.minimal-header {
+  margin-bottom: 30px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 20px;
+}
+
+.minimal-header h1 {
+  font-size: 2rem;
+  font-weight: 300;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.minimal-contact,
+.minimal-links {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 5px;
+}
+
+.minimal-section {
+  margin-bottom: 25px;
+}
+
+.minimal-section h2 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.minimal-section p {
+  line-height: 1.5;
+  margin-bottom: 5px;
+  color: #444;
+}
+
+/* Creative Template Styles */
+.creative-template {
+  background: white;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  min-height: 500px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.creative-sidebar {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 30px;
+}
+
+.creative-profile {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.creative-avatar {
+  font-size: 4rem;
+  margin-bottom: 15px;
+}
+
+.creative-profile h1 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.creative-contact h3,
+.creative-skills h3 {
+  font-size: 1rem;
+  margin-bottom: 15px;
+  border-bottom: 2px solid rgba(255,255,255,0.3);
+  padding-bottom: 8px;
+}
+
+.creative-contact p {
+  font-size: 0.85rem;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.creative-skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.creative-skill {
+  background: rgba(255,255,255,0.2);
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+}
+
+.creative-main {
+  padding: 30px;
+}
+
+.creative-section {
+  margin-bottom: 25px;
+}
+
+.creative-section h2 {
+  color: #667eea;
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  border-left: 3px solid #667eea;
+  padding-left: 12px;
+}
+
+.creative-item {
+  margin-bottom: 10px;
+  line-height: 1.5;
+  color: #555;
+}
+
+/* Edit Button */
+.edit-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: rgba(0,0,0,0.7);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: all 0.3s ease;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.edit-btn:hover {
+  background: rgba(0,0,0,0.9);
+  transform: translateY(-2px);
+}
+
+/* Responsive for templates */
+@media (max-width: 768px) {
+  .creative-template {
+    grid-template-columns: 1fr;
+  }
+  
+  .modern-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .modern-header h1 {
+    font-size: 1.8rem;
+  }
+  
+  .modern-body {
+    padding: 20px;
+  }
+  
+  .ats-template,
+  .minimal-template {
+    padding: 20px;
+  }
+}
