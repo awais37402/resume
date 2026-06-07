@@ -51,7 +51,6 @@ const PDFDownload = ({ targetRef, filename }) => {
 
       let heightLeft = imgHeight;
       let position = 0;
-      let page = 1;
 
       // Add first page
       pdf.addImage(imgData, 'PNG', 0, position, imgWidth, imgHeight);
@@ -63,7 +62,6 @@ const PDFDownload = ({ targetRef, filename }) => {
         pdf.addPage();
         pdf.addImage(imgData, 'PNG', 0, position, imgWidth, imgHeight);
         heightLeft -= pdfHeight;
-        page++;
       }
 
       // Save the PDF
